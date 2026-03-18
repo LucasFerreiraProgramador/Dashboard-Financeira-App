@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 20% 7%;
+    --foreground: 210 40% 96%;
+
+    --card: 228 18% 12%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 228 18% 12%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 228 15% 18%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 228 15% 18%;
+    --muted-foreground: 215 20% 55%;
+
+    --accent: 228 15% 20%;
+    --accent-foreground: 210 40% 96%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 228 15% 18%;
+    --input: 228 15% 18%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.75rem;
+
+    /* Sync Pay custom tokens */
+    --syncpay-blue: 217 91% 60%;
+    --syncpay-blue-dark: 221 83% 53%;
+    --syncpay-green: 142 71% 45%;
+    --syncpay-red: 0 84% 60%;
+    --syncpay-card: 228 18% 12%;
+    --syncpay-sidebar: 228 20% 9%;
+
+    --sidebar-background: 228 20% 9%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 228 15% 16%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 228 15% 14%;
+    --sidebar-ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .animate-pulse-slow {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  .card-sync {
+    background: hsl(var(--syncpay-card));
+    border: 1px solid hsl(228 15% 18%);
+    border-radius: var(--radius);
+  }
+
+  .text-sync-blue {
+    color: hsl(var(--syncpay-blue));
+  }
+
+  .text-sync-green {
+    color: hsl(var(--syncpay-green));
+  }
+
+  .text-sync-red {
+    color: hsl(var(--syncpay-red));
+  }
+
+  .bg-sync-blue {
+    background-color: hsl(var(--syncpay-blue));
+  }
+
+  .bg-sync-green {
+    background-color: hsl(var(--syncpay-green));
+  }
+
+  .bg-sync-red {
+    background-color: hsl(var(--syncpay-red));
+  }
+}

@@ -2,7 +2,7 @@
 
 Uma aplicação web moderna para gestão e visualização de dados financeiros. Este projeto foi desenvolvido com foco em performance, usabilidade e design responsivo, demonstrando conceitos fundamentais de desenvolvimento web com uma interface limpa e intuitiva.
 
-## DESEJA TESTAR O PROJETO?: [CLIQUE AQUI](https://dashboardfinanceira.ferreiradev.com/)
+## DESEJA TESTAR O PROJETO? [CLIQUE AQUI](https://dashboardfinanceira.ferreiradev.com/)
 
 ## 📋 Características
 
@@ -109,4 +109,3 @@ Este projeto demonstra:
 
 Este projeto foi desenvolvido para fins de estudo e prática de desenvolvimento Front-End. Sinta-se livre para usar, modificar e compartilhar para fins de aprendizado.
 
-## 🚀 Let's code! 🚀
